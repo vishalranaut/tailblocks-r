@@ -1,0 +1,5 @@
+library(tailblocks)
+set.seed(7321)
+loads <- rexp(1500)
+model <- fit_peaks(loads, 2)
+return_level(model, c(100, 500, 1000))
